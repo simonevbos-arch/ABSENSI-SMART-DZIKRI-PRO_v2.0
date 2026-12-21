@@ -1,5 +1,5 @@
 // =========================================================================
-// KONFIGURASI SUPABASE — ABSEN SMART v2.0 (Supabase + GitHub Pages)
+// KONFIGURASI SUPABASE — ABSEN SMART v2.0 Dibuat oleh : Jufrin, S.Kom (Supabase + GitHub Pages)
 // Cara mendapatkan: Dashboard Supabase -> Project Settings -> API
 // =========================================================================
 window.APP_CONFIG = {
